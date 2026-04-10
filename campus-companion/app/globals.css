@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  /* Google Material 3 inspired palette */
+  --primary: #0b57d0;
+  /* Google Blue */
+  --on-primary: #ffffff;
+  --primary-container: #d3e3fd;
+  --on-primary-container: #041e49;
+
+  --secondary: #00639b;
+  --secondary-container: #c2e7ff;
+  /* Google Light Blue container */
+  --accent: #c2185b;
+
+  --background: #f8f9fa;
+  /* Off-white background */
+  --surface: #ffffff;
+  --surface-variant: #f0f4f8;
+
+  --foreground: #1f1f1f;
+  --outline: #747775;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-secondary-container: var(--secondary-container);
+  --color-surface: var(--surface);
+  --color-surface-variant: var(--surface-variant);
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  /* Material 3 Card radius */
+  --radius-3xl: 1.75rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: 'Google Sans', 'Roboto', 'Helvetica Neue', sans-serif;
+  /* Fallback to system if not loaded */
+  -webkit-font-smoothing: antialiased;
+}
